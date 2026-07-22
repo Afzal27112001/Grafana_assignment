@@ -1,0 +1,16 @@
+# config/config.yaml
+environment: qa
+
+qa:
+  base_url: https://play.grafana.org
+
+stage:
+  base_url: https://stage.play.grafana.org
+
+prod:
+  base_url: https://play.grafana.org
+
+Grafana:
+  base_url: "https://play.grafana.com/"
+  username: "afzalpasham274@gmail.com"
+  password: "Afzal@123456"
